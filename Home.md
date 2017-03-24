@@ -98,6 +98,7 @@ purge() # the re cache
 
 ---
 ## RegexObjects (returned from compile()):
+
 .match(string[, pos, endpos]) -> MatchObject
 .search(string[, pos, endpos]) -> MatchObject
 .findall(string[, pos, endpos]) -> list of strings
@@ -111,6 +112,7 @@ purge() # the re cache
 .pattern    # string, Passed to compile()
 ---
 ## MatchObjects (returned from match() and search()):
+
 .expand(template) -> string, Backslash & group expansion
 .group([group1...]) -> string or tuple of strings, 1 per arg
 .groups([default]) -> tuple of all groups, non-matching=default
